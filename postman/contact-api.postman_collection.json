@@ -1,0 +1,53 @@
+﻿{
+  "create": {
+    "input": {
+      "name": "nam",
+      "email": "fcpctk@gmail.com",
+      "phone": "0332387512"
+    },
+    "output": {
+      "id": 1,
+      "name": "nam",
+      "email": "fcpctk@gmail.com",
+      "phone": "0332387512",
+      "note": null,
+      "createdAt": "2025-11-19T15:12:08.2084606+07:00",
+      "updatedAt": "2025-11-19T15:12:08.2084606+07:00"
+    }
+  },
+  "getById": {
+    "input": { "id": 1 },
+    "output": {
+      "id": 1,
+      "name": "nam",
+      "email": "fcpctk@gmail.com",
+      "phone": "0332387512",
+      "note": null,
+      "createdAt": "2025-11-19T15:12:08.2084606+07:00",
+      "updatedAt": "2025-11-19T15:12:08.2084606+07:00"
+    }
+  },
+  "update": {
+    "input": {
+      "pathId": 1,
+      "body": {
+        "name": "nam",
+        "email": "fcpctk@gmail.com",
+        "phone": "0332387513"
+      }
+    },
+    "output": {
+      "id": 1,
+      "name": "nam",
+      "email": "fcpctk@gmail.com",
+      "phone": "0332387513",
+      "note": null,
+      "createdAt": "2025-11-19T15:12:08.2084606+07:00",
+      "updatedAt": "2025-11-19T15:22:10.0000000+07:00"
+    }
+  },
+  "delete": {
+    "input": { "id": 1 },
+    "output": { "status": 200 }
+  }
+}
